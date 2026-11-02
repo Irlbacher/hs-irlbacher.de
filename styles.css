@@ -741,3 +741,6 @@ nav.haupt a{min-width:44px;justify-content:center}
 .info-zeile a{display:inline-flex;align-items:center;min-height:44px;margin:-11px 0}
 /* Satzzeichen in Überschriften: heranziehen, sonst wirkt „Heizung ,“ abgesetzt (main.js setzt .satz) */
 .wort .satz{margin-left:-.08em}
+
+/* Gesichts-Fokus (02.11.2026): Bilder mit Kopf am Fotorand zoomen nicht, auch nicht beim Drüberfahren */
+img[data-still]{transform:none!important}
