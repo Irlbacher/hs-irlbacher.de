@@ -29,6 +29,7 @@ button{font:inherit;cursor:pointer;border:none;background:none;color:inherit}
 .foto{filter:saturate(1.02) contrast(1.04)}
 section{padding:clamp(72px,9vw,128px) 0;position:relative}
 section.pt0{padding-top:0}
+section.zahlen-band{padding-top:clamp(40px,5vw,64px)}
 section.creme{background:var(--creme)}
 section.sand{background:var(--sand)}
 section.dunkel{background:var(--nacht);color:#fff}
@@ -273,7 +274,7 @@ body.menu-auf .menu-flaeche a:nth-child(6){transition-delay:.31s}
 
 /* ---------- Statement: Wort für Wort beim Scrollen ---------- */
 .statement{position:relative;overflow:hidden;background:var(--nacht);min-height:clamp(420px,62vh,640px);display:flex;align-items:center;--p:0}
-.statement-bg{position:absolute;inset:0;background-size:cover;background-position:center 30%;filter:saturate(.8) brightness(.3);transform:translate3d(0,calc((var(--p) - .5) * -90px),0) scale(1.18);will-change:transform}
+.statement-bg{position:absolute;inset:0;background-size:cover;background-position:center 22%;filter:saturate(.85) brightness(.38);transform:translate3d(0,calc((var(--p) - .5) * -60px),0) scale(1.1);will-change:transform}
 .statement::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(rgba(15,23,32,.45),rgba(15,23,32,.55))}
 .statement .wrap{position:relative;z-index:2;text-align:center}
 .statement h2{color:#fff;max-width:24ch;margin:0 auto;font-size:clamp(28px,4.2vw,58px)}
@@ -744,3 +745,20 @@ nav.haupt a{min-width:44px;justify-content:center}
 
 /* Gesichts-Fokus (02.11.2026): Bilder mit Kopf am Fotorand zoomen nicht, auch nicht beim Drüberfahren */
 img[data-still]{transform:none!important}
+
+/* ── Mobil-Kopfzeile (15.11.2026): Logo sauber in eigener weißer Pille wie bei Entenmann, kein Überlappen mit der Kontaktzeile, Burger rechts ──
+   Nur bis 1080 px (dort steht das Burger-Menü); Desktop bleibt unverändert. Sobald die Kopfzeile weiß wird (scrolled) oder das Menü offen ist, entfällt die Pille. */
+@media (max-width:1080px){
+  .topbar .wrap{height:38px}
+  header:not(.scrolled) .logo{background:#fff;border-radius:999px;padding:5px 16px;margin:0;box-shadow:0 6px 22px rgba(0,0,0,.22)}
+  header:not(.scrolled) .logo img{height:44px}
+  header:not(.scrolled) .logo img.hell{opacity:0;position:absolute}
+  header:not(.scrolled) .logo img.dunkel{opacity:1;position:static}
+  header.scrolled .logo{padding:0;margin:0}
+  header.scrolled .logo img{height:50px}
+  body.menu-auf header .logo{background:transparent;box-shadow:none;padding:0}
+  body.menu-auf header .logo img.dunkel{opacity:0}
+  body.menu-auf header .logo img.hell{opacity:1;position:static}
+  header.scrolled{background:rgba(255,255,255,.97)}
+  .menu-knopf{min-width:44px;min-height:44px}
+}
