@@ -762,3 +762,6 @@ img[data-still]{transform:none!important}
   header.scrolled{background:rgba(255,255,255,.97)}
   .menu-knopf{min-width:44px;min-height:44px}
 }
+/* Leistungen-Menü linksbündig (Noah, 28.11.2026: „irgendwie zentriert … schaut richtig scheiße aus“) */
+nav.haupt .drop a{justify-content:flex-start;text-align:left}
+nav.haupt .drop a.drop-alle{justify-content:space-between}
