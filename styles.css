@@ -552,6 +552,8 @@ footer nav a:hover,.footer-adresse a:hover{color:var(--gelb)}
 .footer-unten{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;padding-top:26px;font-size:13.5px;color:rgba(255,255,255,.5)}
 .footer-unten a{display:inline-flex;align-items:center;min-height:44px;margin:-12px 0}
 .footer-unten a:hover{color:#fff}
+.footer-unten{align-items:center}
+.footer-unten .erstellt-von{margin:-12px 0;letter-spacing:.01em;--ev-text:#fff}
 .footer-drei{display:inline-flex;gap:6px;margin-left:10px;vertical-align:middle}
 .footer-drei i{width:8px;height:8px;border-radius:50%;display:inline-block}
 
